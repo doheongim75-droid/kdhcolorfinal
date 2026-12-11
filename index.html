@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWARD NOTE · 음악의 가장 빛나는 순간을 기록합니다</title>
+  <meta name="description" content="그래미 어워드의 역대 수상자와 명장면, 기록을 한곳에 모았습니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home" data-nav="">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow line">The Grammy Awards</p>
+      <h1 class="hero-title">음악의 가장 <span class="gold">빛나는 순간을</span><br><span class="gold">기록합니다</span></h1>
+      <p class="hero-lead">그래미 어워드의 역대 수상자와 명장면, 기록을 한곳에 모았습니다.<br>시대를 대표한 아티스트들의 무대를 다시 만나보세요.</p>
+      <div class="hero-actions">
+        <a class="btn-gold" href="winners.html">역대 수상자 살펴보기 <span aria-hidden="true">→</span></a>
+        <a class="btn-ghost" href="nominees.html"><span class="play-ring"></span>올해의 후보 보기</a>
+      </div>
+    </div>
+
+    <div class="archive-bar">
+      <span class="archive-label">Archive</span>
+      <span class="archive-line"></span>
+      <a href="winners.html">연도별·부문별 그래미 수상자를 한눈에 살펴보세요.</a>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    document.querySelector(".play-ring").innerHTML = ICON.play;
+  </script>
+</body>
+</html>

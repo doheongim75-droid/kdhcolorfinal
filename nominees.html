@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>올해의 후보 · AWARD NOTE</title>
+  <meta name="description" content="제69회 그래미 어워드 본상 4개 부문 후보를 확인하고 수상자를 예측해 보세요.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub" data-nav="ceremony">
+  <div class="sub-bg" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main class="sub-main">
+    <ol class="breadcrumb">
+      <li><a href="index.html">홈</a></li>
+      <li><a href="nominees.html">시상식</a></li>
+      <li aria-current="page">올해의 후보</li>
+    </ol>
+
+    <div class="split split-nominees">
+      <section class="split-left intro-panel">
+        <p class="eyebrow">The 69th Grammy Awards</p>
+        <h1 class="intro-title">제69회 그래미 어워드<br><span class="gold">본상 후보</span></h1>
+        <p class="intro-desc">2025년 8월 31일부터 2026년 8월 28일까지 발표된 음악 가운데 그래미 본상 4개 부문 후보에 오른 작품과 아티스트입니다.</p>
+
+        <div class="intro-when">
+          <strong>2027년 2월 7일(일) 오후 4시 (LA 현지)</strong>
+          <span>한국 시간 2월 8일(월) 오전 9시 · Crypto.com Arena, LA</span>
+        </div>
+
+        <dl class="stats">
+          <div><dt>100</dt><dd>시상 부문</dd></div>
+          <div><dt>11</dt><dd>최다 후보 · RAYE</dd></div>
+          <div><dt>5</dt><dd>새로 생긴 부문</dd></div>
+        </dl>
+      </section>
+
+      <section class="split-right">
+        <div class="tabs" id="tabs" role="tablist" aria-label="본상 부문"></div>
+        <div id="nominee-stage">
+          <p class="eyebrow cat-label" id="cat-en"></p>
+          <ol class="nominee-grid" id="nominee-list"></ol>
+        </div>
+        <div class="pick-foot">
+          <p>후보를 눌러 <span class="gold" id="hint-cat"></span>를 예측해 보세요.</p>
+          <button type="button" class="text-btn" id="reset">예측 초기화</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="road" id="road" aria-label="시상식 일정">
+      <p class="road-label">Road to 69th</p>
+      <div class="road-track">
+        <span class="road-line"><span class="road-fill" id="road-fill"></span></span>
+        <ol id="road-list"></ol>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/nominees.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>역대 수상자 · AWARD NOTE</title>
+  <meta name="description" content="연도별·부문별 그래미 본상 수상자를 한눈에 살펴보세요.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub" data-nav="winners">
+  <div class="sub-bg" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main class="sub-main">
+    <ol class="breadcrumb">
+      <li><a href="index.html">홈</a></li>
+      <li><a href="winners.html">수상자</a></li>
+      <li aria-current="page">역대 수상자</li>
+    </ol>
+
+    <div class="split" id="stage">
+      <section class="split-left year-panel">
+        <p class="eyebrow" id="edition-en"></p>
+        <p class="big-year" id="year"></p>
+        <span class="short-line"></span>
+        <h1 class="panel-title" id="edition-ko"></h1>
+        <p class="panel-meta" id="meta"></p>
+        <div class="year-nav">
+          <button type="button" class="year-btn" id="prev" aria-label="이전 시상식"><i class="ic-left"></i><span></span></button>
+          <button type="button" class="year-btn" id="next" aria-label="다음 시상식"><span></span><i class="ic-right"></i></button>
+        </div>
+      </section>
+
+      <section class="split-right" aria-label="본상 수상작">
+        <ul class="winner-list" id="winner-list"></ul>
+      </section>
+    </div>
+
+    <nav class="timeline" aria-label="연도 선택">
+      <ul id="timeline"></ul>
+    </nav>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    document.querySelector(".ic-left").innerHTML = ICON.left;
+    document.querySelector(".ic-right").innerHTML = ICON.right;
+  </script>
+  <script src="js/winners.js"></script>
+</body>
+</html>

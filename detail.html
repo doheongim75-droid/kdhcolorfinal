@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>앨범 정보 · AWARD NOTE</title>
+  <meta name="description" content="그래미 수상작의 앨범 정보와 수록곡을 살펴보세요.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub page-detail" data-nav="winners">
+  <div class="sub-bg" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main class="sub-main detail-main">
+    <ol class="breadcrumb">
+      <li><a href="index.html">홈</a></li>
+      <li><a id="crumb-year" href="winners.html"></a></li>
+      <li aria-current="page">앨범 정보</li>
+    </ol>
+
+    <div class="detail" id="detail-stage">
+      <div class="detail-cover" id="detail-cover"></div>
+
+      <section class="detail-info">
+        <div class="detail-tags">
+          <p class="eyebrow line" id="d-edition"></p>
+          <span class="award-pill" id="d-award"></span>
+        </div>
+        <h1 class="detail-title" id="d-title"></h1>
+        <p class="detail-artist" id="d-artist"></p>
+        <p class="detail-note" id="d-note"></p>
+
+        <dl class="facts" id="d-facts"></dl>
+
+        <div id="d-tracks-wrap">
+          <p class="eyebrow tracklist-label">Tracklist</p>
+          <ol class="tracklist" id="d-tracks"></ol>
+        </div>
+      </section>
+    </div>
+
+    <nav class="detail-bar" aria-label="같은 해 다른 수상작">
+      <a class="back-link" id="back-link" href="winners.html"><i class="ic-back"></i>수상작 목록으로</a>
+      <ul class="sibling-list" id="siblings"></ul>
+      <div class="detail-arrows">
+        <button type="button" class="round-btn" id="d-prev" aria-label="이전 수상작"></button>
+        <button type="button" class="round-btn" id="d-next" aria-label="다음 수상작"></button>
+      </div>
+    </nav>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>
