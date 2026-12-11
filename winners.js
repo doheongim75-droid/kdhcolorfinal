@@ -51,7 +51,7 @@
     $("#winner-list").innerHTML = CATEGORIES.map((c) => {
       const item = w[c.key];
       const folder = c.key === "bna" ? "artists" : "covers";
-      const img = `images/${folder}/${slugify(item.title)}.jpg`;
+      const img = `${slugify(item.title)}.jpg`;
       const hit = q && (item.title + " " + item.artist).toLowerCase().includes(q);
       const sub = c.key === "bna" && item.artist === item.title ? "" : item.artist;
       return `<li class="winner${hit ? " is-hit" : ""}">

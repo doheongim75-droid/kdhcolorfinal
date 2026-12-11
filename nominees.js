@@ -40,7 +40,7 @@
       const picked = picks[key] === i;
       return `<li class="nominee${picked ? " is-picked" : ""}">
           <span class="n-num">${num}</span>
-          ${coverHTML(`images/${folder}/${slugify(n.title)}.jpg`, n.title)}
+          ${coverHTML(`${slugify(n.title)}.jpg`, n.title)}
           <div class="n-main"><h3>${n.title}</h3>${n.artist ? `<p>${n.artist}</p>` : ""}</div>
           <button type="button" class="circle-btn star" data-i="${i}" aria-pressed="${picked}"
             aria-label="${n.title} 수상 예측">${ICON.star}</button>

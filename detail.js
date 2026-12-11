@@ -27,10 +27,10 @@
   }
 
   function coverSrc(item, key, forDetail) {
-    if (forDetail && item.album && item.album.cover) return `images/covers/${item.album.cover}.jpg`;
+    if (forDetail && item.album && item.album.cover) return `${item.album.cover}.jpg`;
     const folder = key === "bna" && !forDetail ? "artists" : "covers";
-    if (key === "bna" && forDetail && !item.album) return `images/artists/${slugify(item.title)}.jpg`;
-    return `images/${folder}/${slugify(item.title)}.jpg`;
+    if (key === "bna" && forDetail && !item.album) return `${slugify(item.title)}.jpg`;
+    return `${slugify(item.title)}.jpg`;
   }
 
   function render() {

@@ -124,7 +124,7 @@ function coverHTML(src, label, cls = "") {
     </div>`;
 }
 
-/* 배경 음악 버튼: audio/bgm.mp3 파일이 있으면 재생 */
+/* 배경 음악 버튼: bgm.mp3 파일이 있으면 재생 */
 function buildMusicButton() {
   const btn = document.createElement("button");
   btn.className = "music-btn";
@@ -133,14 +133,16 @@ function buildMusicButton() {
   btn.innerHTML = `${ICON.note}<span class="eq"><i></i><i></i><i></i></span>`;
   document.body.appendChild(btn);
 
-  const audio = new Audio("audio/bgm.mp3");
+  const audio = new Audio();
+  audio.preload = "none";
+  audio.src = "bgm.mp3";
   audio.loop = true;
   audio.volume = 0.5;
 
   btn.addEventListener("click", () => {
     if (audio.paused) {
       audio.play().then(() => btn.classList.add("playing"))
-        .catch(() => toast("audio 폴더에 bgm.mp3 파일을 넣으면 음악이 재생돼요."));
+        .catch(() => toast("bgm.mp3 파일을 넣으면 음악이 재생돼요."));
     } else {
       audio.pause();
       btn.classList.remove("playing");
